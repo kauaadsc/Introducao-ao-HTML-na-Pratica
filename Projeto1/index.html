@@ -1,0 +1,221 @@
+<html>
+
+<head>
+    <title>Introdução ao HTML na Prática</title>
+</head>
+
+<body>
+    <h1>Introdução ao HTML na Prática</h1>
+    <hr />
+
+    <h2 id="indice">Indíce</h2>
+    <ol>
+        <li><a href="#entendendoComunicação">Entendendo Comunicação Client x Server</a>
+            <ul>
+                <li><a href="#apresentacao">Apresentação do Curso e Professor</a></li>
+                <li><a href="#historia">História da Web</a></li>
+                <li><a href="#clients">O que são Clients</a></li>
+                <li><a href="#servers">O que são Servers</a></li>
+                <li><a href="#linguagens">Linguagens de Programação</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#introducaoHTML">Introdução ao HTML na Prática</a>
+            <ul>
+                <li><a href="#ferramentas">Ferramentas Utilizadas</a></li>
+                <li><a href="#inspetorElementos">Inspetor de Elementos</a></li>
+                <li><a href="#estruturaBasica">Estrutura Básica do HTML</a></li>
+                <li><a href="#tags">Tags</a></li>
+                <li><a href="#atributos">Atributos das Tags</a></li>
+                <li><a href="#textos">Textos</a></li>
+                <li><a href="#listas">Listas Ordenadas e Não Ordenadas</a></li>
+                <li><a href="#links">Links</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#referencias">Referências</a>
+            <ul>
+                <li><a href="#indentacao">Indentação</a></li>
+                <li><a href="#paragrafosQuebras">Parágrafos e Quebras - @Curso em Vídeo HTML5 e CSS3</a></li>
+                <li><a href="#historiaWeb">Uma breve história da Web</a></li>
+                <li><a href="#crieListas">Crie uma lista de itens ordenados ou não ordenados no HTML</a></li>
+            </ul>
+        </li>
+    </ol>
+
+    <h2 id="entendendoComunicação">Entendendo Comunicação Client x Server</h2>
+
+    <p>
+        A comunicação entre cliente e servidor é, basicamente, o processo que permite ao usuário interagir com uma
+        aplicação. Esse fluxo envolve desde o momento em que o usuário acessa o sistema pelo navegador até a resposta
+        final enviada pelo servidor.
+    </p>
+
+    <h3 id="apresentacao">Apresentação do Curso e Professor</h3>
+    <p>
+        Nesta aula, o professor <u>Diogo Mainardes</u> apresenta um breve resumo de sua carreira e compartilha um pouco
+        de sua trajetória profissional, introduzindo o que será trabalhado ao longo do <font color="blue" face="Arial">
+            primeiro módulo</font> do curso.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="historia">História da Web</h3>
+    <p>
+        Nessa primeira aula, é apresentado um breve panorama sobre a história da web, passando por nomes importantes da
+        computação, como <mark>Ada Lovelace, Tim Berners-Lee</mark><sup>*</sup>. Também são mencionados os primeiros
+        computadores — como o Mark I e o Colossus — e os primeiros navegadores, entre eles o WorldWideWeb e o Netscape.
+    </p>
+    <p>
+        <sup>*</sup>Ada Lovelace é reconhecida como a primeira programadora da história por ter desenvolvido o primeiro
+        algoritmo destinado ao processamento por uma máquina. Tim Berners-Lee, por sua vez, é considerado o pai da web
+        por ter criado o protocolo HTTP e desenvolvido o primeiro site da história.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="clients">O que são Clients</h3>
+    <p>
+        Em poucas palavras, client é o lado do usuário. Os clients nada mais são do que os dispositivos que acessam os
+        servidores pela internet. Isso inclui desde smartphones e computadores até televisões, carros e outros
+        eletrônicos capazes de se conectar à rede.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="servers">O que são Servers</h3>
+    <p>
+        Embora a maioria das pessoas não perceba sua presença no dia a dia, os servidores estão profundamente integrados
+        à rotina de todos que têm acesso à internet. Eles são, basicamente, os ambientes que acessamos pelo lado client.
+        Tudo o que visitamos online está armazenado em um servidor, que controla o funcionamento de cada site. Os
+        clients enviam uma requisição e o servidor retorna uma resposta. Além disso, é o servidor que mantém a
+        comunicação direta com o banco de dados.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="linguagens">Linguagens de Programação</h3>
+    <p>
+        Linguagens de programação são a forma que os desenvolvedores utilizam para enviar instruções aos computadores.
+        De maneira geral, elas se dividem em três categorias principais: linguagens de baixo nível, assembly e
+        linguagens de alto nível. Quanto menor o nível, maior o contato direto com o hardware; já as linguagens de alto
+        nível são mais próximas da linguagem humana, tornando seu uso mais simples e intuitivo.
+
+
+    </p>
+    <p>
+        <small>Nota: A capacidade de processamento dos computadores modernos pode atingir velocidades de até
+            10<sup>9</sup> operações por segundo, enquanto os primeiros computadores processavam aproximadamente
+            10<sub>3</sub> operações no mesmo período.</small>
+    </p>
+    <blockquote><small>Explicação baseada no livro <i>Java Como Programar — 10ª edição, de Paul Deitel</i></small>
+    </blockquote>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h2 id="introducaoHTML">Introdução ao HTML na Prática</h2>
+    <p>
+        É aqui que somos introduzidos ao <abbr title="HyperText Markup Language">HTML</abbr>, que nada mais é do que a
+        linguagem usada para criar páginas web. O HTML não é uma linguagem de programação, mas sim uma linguagem de
+        marcação, pois utiliza tags que indicam o início e o fim de cada elemento e de suas funcionalidades.
+    </p>
+    <h3 id="ferramentas">Ferramentas Utilizadas</h3>
+
+    <p>
+        Nesta aula, o professor apresenta as principais ferramentas que serão utilizadas ao longo do curso, incluindo o
+        <strong>Visual Studio Code</strong> e algumas de suas extensões, como o <strong>Live Server</strong>.
+    </p>
+
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="inspetorElementos">Inspetor de Elementos</h3>
+
+    </p>
+    O inspetor de elementos é uma ferramenta presente na maioria dos navegadores e permite aos desenvolvedores web
+    visualizar e modificar o código HTML e CSS de uma página em tempo real. Com ele, é possível examinar a estrutura da
+    página, conferir os estilos aplicados, depurar problemas de layout e testar alterações de forma rápida e prática.
+    Essa ferramenta é essencial para o desenvolvimento e a depuração de páginas web, pois facilita a identificação de
+    erros e a experimentação de ajustes no design e na funcionalidade. A seguir, é exibida uma imagem do inspetor de
+    elementos do navegador Google Chrome:
+    </p>
+    <img src="Inspetor de Elementos.png" alt="Inspetor de Elementos" width="1500" title="Inspetor de Elementos" />
+    <br />
+    <br />
+
+
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="estruturaBasica">Estrutura Básica do HTML</h3>
+    <p>
+        A estrutura básica de um documento HTML é formada por diversas tags que definem as diferentes partes da página,
+        como o cabeçalho e o corpo. A seguir, temos um exemplo simples de como essa estrutura é organizada:
+    </p>
+    <img src="Exemplo HTML.png" alt="Exemplo HTML" width="800" title="Exemplo HTML" />
+
+    <br />
+    <br />
+
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="tags">Falando sobre Tags</h3>
+    <p>
+        Tags são elementos essenciais do HTML e são responsáveis por definir a estrutura e o conteúdo de uma página web.
+        Elas são usadas para marcar diferentes partes do documento, como títulos, parágrafos, listas, links, imagens e
+        muito mais. Geralmente, aparecem em pares — uma tag de abertura e outra de fechamento — embora algumas sejam
+        auto-fechantes.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="atributos">Atributos das Tags</h3>
+    <p>
+        Atributos são informações adicionais que podem ser inseridas nas tags HTML para fornecer mais detalhes ou
+        controlar o comportamento dos elementos. Eles são sempre definidos na tag de abertura e são formados por um nome
+        e um valor, separados por um sinal de igual. Normalmente, o valor do atributo é colocado entre aspas.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="textos">Textos</h3>
+    <p>
+        No HTML, o texto é o conteúdo principal que é exibido em uma página web. Ele pode ser formatado e estruturado
+        usando várias tags HTML para melhorar a legibilidade e a apresentação. Algumas das tags mais comuns usadas para
+        formatar texto incluem: &lt;p&gt; para parágrafos, &lt;h1&gt; a &lt;h6&gt; para títulos de diferentes níveis,
+        &lt;strong&gt; para texto em negrito, &lt;i&gt; para texto em itálico, &lt;u&gt; para texto sublinhado, entre
+        outras.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="listas">Listas Ordenadas e Não Ordenadas</h3>
+    <p>
+        Listas são usadas em HTML para organizar itens de forma estruturada. Existem dois tipos principais de listas:
+        listas ordenadas e listas não ordenadas. As listas ordenadas são criadas usando a tag &lt;ol&gt; (ordered list)
+        e exibem os itens com uma numeração sequencial. Cada item da lista é definido pela tag &lt;li&gt; (list item).
+        Já as listas não ordenadas são criadas com a tag &lt;ul&gt; (unordered list) e exibem os itens com marcadores
+        (bullets) em vez de números. Assim como nas listas ordenadas, cada item é definido pela tag &lt;li&gt;.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+    <h3 id="links">Links</h3>
+    <p>
+        Links, são utilizados para fazer a navegação entre as páginas html, seja interna, ou externa.
+        Para se criar um link, utilizamos a tag &lt;a&gt; que significa âncora. Podemos também, utilizar essa tag,
+        para navegar dentro da mesma página, utilizando o atributo href com o valor iniciando com # seguido do id.
+    </p>
+    <a href="#indice"><small>(Voltar)</small></a>
+
+
+
+
+    <h2 id="referencias">Referências</h2>
+    <a href="https://www.youtube.com/watch?v=-cHiXYgkECc" target="_blank" id="indentacao">Indentação de código</a>
+    <br />
+    <a href="https://www.youtube.com/watch?v=f6NTJdtEFOc&list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n&index=13"
+        target="_blank" id="paragrafosQuebras">Parágrafos e Quebras - @Curso em Vídeo HTML5 e CSS3</a>
+    <br />
+    <a href="https://home.cern/science/computing/birth-web/short-history-web" target="_blank" id="historiaWeb">Uma breve
+        história da Web</a>
+    <br />
+    <a href="https://dev.to/stefanyrepetcki/criar-uma-lista-de-itens-ordenada-ou-nao-ordenada-no-html-55bh"
+        target="_blank" id="crieListas">Crie uma lista de itens ordenados ou não ordenados no HTML</a>
+    <br />
+    <br />
+    <a href="#indice"><small>(Voltar)</small></a>
+
+</body>
+
+</html>
